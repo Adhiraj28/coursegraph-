@@ -1,6 +1,6 @@
 # CourseGraph evaluation report
 
-Generated 2026-12-07 by `python -m coursegraph.evaluation.report` from the rows in `eval/run/`.
+Generated 2026-12-07 by `python -m coursegraph.evaluation.report` from the rows in `eval/run-nemotron-3.5-lightning-30b-a3b/`.
 
 ## Setup
 

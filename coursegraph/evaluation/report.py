@@ -144,7 +144,7 @@ def build() -> str:
     add = out.append
 
     add("# CourseGraph evaluation report\n")
-    add(f"Generated {date.today().isoformat()} by `python -m coursegraph.evaluation.report` from the rows in `eval/run/`.\n")
+    add(f"Generated {date.today().isoformat()} by `python -m coursegraph.evaluation.report` from the rows in `{RUN_DIR.relative_to(EVAL_DIR.parent).as_posix()}/`.\n")
     add("## Setup\n")
     add(f"- **Benchmark:** {len(items)} questions ({benchmark['name']}), from the {benchmark['source']}.")
     add(f"- **Model under test:** {_label(config.CHAT_MODEL)}, the same model for both systems.")
