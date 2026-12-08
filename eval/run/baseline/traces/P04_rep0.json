@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "I have COMP-2540 and STAT-2920, but I have not taken STAT-2910. Do I meet the prerequisites for COMP-3710?"
+  },
+  {
+    "role": "assistant",
+    "content": "I can't confirm that from the information I have, so I don't want to guess. Prerequisites for COMP-3710 aren't included in my reference material here.\n\nTo check:\n\n1. **Look up COMP-3710 in the current University of Windsor Undergraduate Calendar.** The prerequisite list there is authoritative. Note that it may be stated as a course, or as a course \"or equivalent,\" and some prerequisites allow a corequisite or instructor permission.\n2. **Check STAT-2910 specifically.** If it's listed as a prerequisite, you'd need it or an approved equivalent before enrolling. If it's not listed, your current courses may be enough.\n3. **Confirm with your academic advisor or the Computer Science department** if the calendar is unclear, or if you're considering enrolling now and a prerequisite might be waived.\n\nIf you paste the prerequisite text from the calendar, I can help you interpret it against the courses you've completed."
+  }
+]

@@ -1,0 +1,15 @@
+# Only what the app needs to run (no evaluation or test tools), pinned to the
+# versions it was built and tested with, so a copied index loads unchanged.
+pymupdf==2.2
+requests==2.34.2
+python-dotenv==1.2.4
+sentence-transformers==6.3.0
+transformers==5.24.1
+torch==2.15.0
+faiss-cpu==1.16.0
+langchain-core==1.8.5
+langchain-community==0.4.2
+langchain-huggingface==1.3.0
+langchain-nvidia-ai-endpoints==1.5.0
+anthropic==2.14.0
+streamlit==1.67.0

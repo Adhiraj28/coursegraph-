@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which statistics course does the Bachelor of Science (Honours Computer Science with Software Engineering Specialization) require?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the official program requirements for the Honours Computer Science with Software Engineering Specialization in my reference data, so I can't confirm which statistics course it requires. Requirements also change between catalogue years, so I don't want to guess.\n\nTo get the correct answer:\n\n- **Check the current University of Windsor Undergraduate Calendar**, under the Computer Science (Science) program requirements for the Software Engineering Specialization. The calendar lists the required statistics course and any approved alternatives.\n- **Contact the School of Computer Science** or your academic advisor to confirm the requirement for your catalogue year.\n\nIf you tell me which catalogue year you're following, or paste the requirements section from the calendar, I can help you map out the prerequisites and your remaining course sequence."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which courses are recommended in fourth year of the Bachelor of Computer Science (Honours Applied Computing)?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the official, current program requirements for the Bachelor of Computer Science (Honours Applied Computing) at the University of Windsor, so I can't reliably list the fourth-year courses. Guessing could send you into the wrong registration.\n\nTo get accurate information:\n\n- **Check the Undergraduate Calendar** on the University of Windsor website. The program's degree requirements and year-by-year course lists are published there, and they are the authoritative source.\n- **Contact the School of Computer Science** or an academic advisor. They can confirm the fourth-year requirements and any electives or options for your catalogue year.\n- **Check your degree audit** in WebAdvisor or your student portal, which shows which requirements you've completed and which remain.\n\nIf you paste the program requirements or calendar section here, I can help you work out which fourth-year courses fit your remaining requirements, check prerequisites, or plan your schedule."
+  }
+]

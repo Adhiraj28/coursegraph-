@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which web development course can I take that counts toward a Computer Science major?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the current course catalog or your degree audit, so I can't confirm which web development courses count toward your major. Course offerings and degree rules change from year to year, and I don't want to give you a code that turns out to be wrong.\n\nTo find out:\n\n1. **Check the University of Windsor undergraduate calendar** for the Computer Science program. The major requirements list approved electives, and web-related courses are often listed there.\n2. **Search the course schedule** for web development, web programming, or internet computing courses, then compare each one against the calendar's elective list.\n3. **Confirm with your academic advisor** or the Computer Science department before you register. They can tell you whether a course fills a core requirement, an elective slot, or neither.\n\nIf you tell me your year of study and which requirements you've already completed, I can help you work out what to look for."
+  }
+]

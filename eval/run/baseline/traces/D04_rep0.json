@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which project course must Bachelor of Computer Science (Honours) students complete?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have verified details of the current University of Windsor program requirements, so I can't name the project course with confidence. Course codes and requirements change between calendar years, and a wrong code could cost you time.\n\nTo confirm it:\n- **Check the current Undergraduate Calendar** for the Bachelor of Computer Science (Honours) program requirements, usually listed under the School of Computer Science.\n- **Contact the School of Computer Science** or your academic advisor, who can confirm the course and any prerequisites.\n- **Check your degree audit** in your student portal, which lists your outstanding requirements.\n\nIf you tell me which year you started, I can help you work out what to ask your advisor or how to read the calendar entry."
+  }
+]

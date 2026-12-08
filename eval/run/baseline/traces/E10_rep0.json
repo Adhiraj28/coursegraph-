@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which Computer Science course covers quantum computing?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the current course catalog, so I can't confirm which Computer Science course at the University of Windsor covers quantum computing. Offerings change from year to year, and quantum topics are sometimes taught as special topics courses.\n\nTo find out:\n- **Check the University of Windsor undergraduate or graduate calendar** for CS course descriptions.\n- **Look at the current term's timetable** for special topics or seminar courses that mention quantum computing.\n- **Ask the CS department or your academic advisor**, who can tell you whether a quantum course is planned.\n\nIf you tell me which courses you've already completed, I can help you check prerequisites or see how a quantum course would fit your degree requirements."
+  }
+]

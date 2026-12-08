@@ -1,0 +1,64 @@
+{
+  "metrics": [
+    {
+      "id": "correct",
+      "label": "Correct",
+      "kind": "binary"
+    },
+    {
+      "id": "hallucinated",
+      "label": "Hallucinated",
+      "kind": "binary",
+      "better": "lower"
+    },
+    {
+      "id": "abstained",
+      "label": "Abstained",
+      "kind": "binary",
+      "better": "lower"
+    },
+    {
+      "id": "key_fact_recall",
+      "label": "Key facts",
+      "kind": "float",
+      "scale": 1
+    },
+    {
+      "id": "answer_relevancy",
+      "label": "Relevancy",
+      "kind": "float",
+      "scale": 1
+    },
+    {
+      "id": "faithfulness",
+      "label": "Faithfulness",
+      "kind": "float",
+      "scale": 1
+    },
+    {
+      "id": "retrieval_recall",
+      "label": "Retr. recall",
+      "kind": "float",
+      "scale": 1
+    },
+    {
+      "id": "retrieval_precision",
+      "label": "Retr. precision",
+      "kind": "float",
+      "scale": 1
+    },
+    {
+      "id": "retrieval_mrr",
+      "label": "Retr. MRR",
+      "kind": "float",
+      "scale": 1
+    }
+  ],
+  "perf_fields": [
+    {
+      "id": "latency_s",
+      "label": "Latency",
+      "unit": "s"
+    }
+  ]
+}

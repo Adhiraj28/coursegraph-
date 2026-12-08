@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "What are the prerequisites for COMP-3999?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have reliable information about a course numbered COMP-3999 at the University of Windsor, and I can't confirm that it exists. I don't want to guess at prerequisites and send you the wrong information.\n\nTo find the prerequisites:\n\n- **Check the University of Windsor Undergraduate Academic Calendar** for the Computer Science section. Each course listing includes its prerequisites, corequisites, and antirequisites.\n- **Check the course schedule in WebAdvisor or Lancer Portal** for the current term.\n- **Contact the School of Computer Science** or your academic advisor to confirm the course code and its requirements.\n\nIf you tell me the course title or what you're hoping to take it for, I can help you work out which courses might fit your degree plan."
+  }
+]

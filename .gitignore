@@ -1,0 +1,32 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# generated artefacts (rebuild with: python -m coursegraph.build)
+data/processed/
+data/index/
+data/cache/
+
+# evaluation: derived files (the graded rows in eval/run/*/results.jsonl are kept)
+eval/run/trajectory/
+
+# course outlines are not public documents: keep them out of the repository
+outlines/
+
+# open-model run traces include passages from the course outlines
+eval/run-nemotron-3.5-lightning-30b-a3b/*/traces/
+
+# the calendar PDF is downloaded by the build
+data/raw/
+
+# project documents, exports and editor settings (not source code)
+*.pdf
+*.docx
+*.pptx
+*.zip
+.vscode/

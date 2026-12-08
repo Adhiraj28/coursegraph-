@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which extra courses must Honours Bachelor of Information Technology (BIT) students in the co-op stream complete?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have verified details on the current co-op requirements for the Honours Bachelor of Information Technology at the University of Windsor, so I can't list the specific extra courses without risking an error.\n\nCo-op programs usually add required work-term courses (often numbered sequentially, such as a first, second, and third work term) and may require registration in a co-op seminar or preparation course, plus minimum academic standing to stay in the stream. Check these in:\n\n1. **The current Undergraduate Academic Calendar** (University of Windsor), under the BIT program and co-op sections.\n2. **The Co-operative Education / Career Services office**, which can confirm the exact course codes, the number of work terms, and eligibility rules.\n3. **Your academic advisor**, who can review your degree audit against your transcript.\n\nIf you share the calendar's program requirements, I can help you map out what's still needed."
+  }
+]

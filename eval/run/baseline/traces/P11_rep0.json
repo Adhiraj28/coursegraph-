@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "What is the prerequisite for COMP-4670 Network Security?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have verified prerequisite information for COMP-4670 Network Security in my reference materials, so I can't give you a reliable answer.\n\nTo confirm the prerequisites, you can:\n\n- **Check the University of Windsor Undergraduate Calendar** (the official source for course descriptions and prerequisites).\n- **Contact the School of Computer Science advising office** to confirm, especially if you're planning your schedule around this course.\n\nIf you tell me which program you're in and which courses you've completed, I can help you think through what you might be eligible for."
+  }
+]

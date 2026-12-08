@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "What do I need to have completed before taking Data Structures and Algorithms?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have access to the University of Windsor's current course catalog, so I can't confirm the exact prerequisites for Data Structures and Algorithms. Prerequisites also vary by course code and can change from year to year.\n\nTo get an accurate answer, you can:\n\n- **Check the course calendar** on the University of Windsor website. Search for the course code (for example, COMP 2xxx or COMP 3xxx) and look for the \"Prerequisites\" line.\n- **Look at the course listing in WebAdvisor or your student portal**, which often shows prerequisites when you select a course.\n- **Contact the School of Computer Science** or your academic advisor to confirm, especially if you're planning around graduation timing.\n\nIf you tell me which program you're in and which courses you've already completed, I can help you think through what you may still need to take."
+  }
+]

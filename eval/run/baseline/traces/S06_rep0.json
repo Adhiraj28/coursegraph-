@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "What must I complete before I can take COMP-4150 Advanced and Practical Database Systems?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have verified prerequisite information for COMP-4150 in front of me, so I can't give you the exact requirements without risking an error.\n\nTo confirm them:\n- **Check the University of Windsor undergraduate calendar** (the official course description lists prerequisites, corequisites, and any permission requirements).\n- **Check your degree audit** (Degree Works or your student portal), which shows what you've completed and what you still need.\n- **Contact the School of Computer Science advising office** to confirm, especially if you've taken equivalent courses elsewhere or want to know whether a prerequisite can be waived.\n\nIf you tell me which courses you've completed, I can help you think through which options or next steps might be relevant, though the final determination should come from the official calendar or an advisor."
+  }
+]

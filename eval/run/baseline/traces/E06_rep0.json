@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which course covers data mining and big data?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have access to the current University of Windsor course catalogue, so I can't confirm which course covers data mining and big data or its exact course code.\n\nTo find it, you could:\n\n- **Search the University of Windsor undergraduate calendar** for Computer Science course listings. Look for terms like \"data mining,\" \"big data,\" or \"data analytics.\"\n- **Check the School of Computer Science website** for current course offerings and descriptions.\n- **Ask your academic advisor**, who can confirm the course and whether it fits your degree requirements.\n\nIf you tell me which program or year you're in, I can help you think through how an elective like this might fit into your degree plan, though you'll want to verify the details against the official calendar."
+  }
+]

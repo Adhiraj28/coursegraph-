@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which mathematics and statistics courses are required for the Bachelor of Computer Science (Honours Applied Computing)?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have a verified copy of the current University of Windsor Undergraduate Calendar, so I can't reliably list the exact mathematics and statistics course codes for the Bachelor of Computer Science (Honours Applied Computing). Listing codes from memory could send you into the wrong registration.\n\nTo get the accurate list:\n\n1. **Check the official Undergraduate Calendar** for the Faculty of Science (or the school offering the program) under the Computer Science degree requirements. Make sure you're looking at the catalogue year you were admitted under.\n2. **Contact the School of Computer Science** or your academic advisor to confirm the requirements and any options you can choose from.\n\nIf you can paste the requirements section from the calendar, I can help you map out the courses, check prerequisites, or plan your term schedule."
+  }
+]

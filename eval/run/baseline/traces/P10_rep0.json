@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "COMP-3300 Operating Systems Fundamentals requires MATH-1730, doesn't it?"
+  },
+  {
+    "role": "assistant",
+    "content": "I can't verify that. I don't have the University of Windsor course catalog or prerequisite data available here, so I can't confirm whether COMP-3300 requires MATH-1730.\n\nTo check:\n- **Undergraduate Calendar**: the official course description lists prerequisites and corequisites.\n- **Student Centre / WebAdvisor**: shows prerequisites for the course in your registration system.\n- **Your academic advisor or the School of Computer Science**: they can confirm and tell you whether a prerequisite can be waived.\n\nIf you tell me which program you're in, I can help you plan the sequence of courses around it."
+  }
+]

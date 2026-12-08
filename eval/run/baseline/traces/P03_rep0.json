@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "What are the prerequisites for COMP-3540 Theory of Computation?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the official prerequisite details for COMP-3540 in my reference material, so I can't confirm them without risking an error. Please check:\n\n- **The University of Windsor Undergraduate Calendar** (course description for COMP-3540), which lists the official prerequisites and any corequisites.\n- **Your academic advisor** or the School of Computer Science, who can confirm the current requirements and whether you've met them.\n\nIf you tell me which courses you've completed, I can help you work out whether they likely satisfy the prerequisites and how COMP-3540 fits into your degree plan."
+  }
+]

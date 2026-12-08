@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "What does the calendar recommend for third year of the Bachelor of Computer Science (General)?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the current University of Windsor Undergraduate Calendar in front of me, so I can't give you the exact third-year course list without risking an error.\n\nTo find it:\n\n- **Undergraduate Calendar (uwindsor.ca):** Look up the Bachelor of Computer Science (General) program requirements. Third-year requirements are usually listed by year, with required courses and electives.\n- **School of Computer Science:** Program sheets and advising information are often posted there.\n- **Academic advisor:** An advisor can confirm the requirements for your catalogue year and check that your plan meets degree rules.\n\nIf you paste the third-year section of the calendar here, or tell me which courses you've completed, I can help you check prerequisites, sequencing, or what's still needed."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which first-year courses does the Bachelor of Science (Honours Computer Information Systems) recommend?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the official University of Windsor program requirements in front of me, so I can't confirm the exact first-year course list for the Bachelor of Science (Honours) in Computer Information Systems. Course codes and requirements also change between calendar years, so I don't want to guess.\n\nTo get an accurate answer:\n\n- **Check the current Undergraduate Calendar** on the University of Windsor website, under the Faculty of Science or the School of Computer Science, for the program's year-one requirements.\n- **Contact an academic advisor** in the School of Computer Science, who can confirm the list for your intake year.\n- **Check your degree audit or Degree Works/Student Planner** if the university provides one, since it shows the requirements that apply to you.\n\nIf you tell me your intake year or paste in the relevant calendar section, I can help you organize the courses, check prerequisites, or plan your schedule."
+  }
+]

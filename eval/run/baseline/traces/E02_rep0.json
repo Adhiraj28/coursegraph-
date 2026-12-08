@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which specializations can I choose in the Bachelor of Computer Science (Honours)?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have a verified list of the specializations currently offered in the Bachelor of Computer Science (Honours) at the University of Windsor, and I don't want to guess and give you wrong options.\n\nTo get the accurate list:\n\n- **Check the current Undergraduate Calendar** on the University of Windsor website. Look under the School of Computer Science program requirements for the BCS (Honours).\n- **Contact the School of Computer Science** or an academic advisor. They can confirm which specializations are available for your entry year and what each requires.\n\nIf you tell me which specializations you're considering, I can help you compare their course requirements or check prerequisites."
+  }
+]

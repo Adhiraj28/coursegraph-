@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Is there a recommended corequisite for COMP-3670 Computer Networks?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have verified catalog data for COMP-3670's corequisites, so I can't say with confidence whether one is recommended. Please check the current University of Windsor undergraduate calendar entry for COMP-3670, which lists prerequisites, corequisites, and any recommended courses. Your academic advisor can also confirm this for the current term, since requirements can change."
+  }
+]

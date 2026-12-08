@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "How many Arts, Languages or Social Sciences courses does the Bachelor of Computer Science (Honours) require?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the current University of Windsor calendar requirements for the Bachelor of Computer Science (Honours), so I can't give you a reliable number. Requirements like this can change between catalogue years, and guessing could lead you to plan your schedule incorrectly.\n\nTo find the exact requirement:\n\n1. **Check the Undergraduate Academic Calendar** on the University of Windsor website. Look under the Bachelor of Computer Science (Honours) program requirements for the breadth or elective section, which usually specifies Arts, Languages, or Social Sciences credits.\n2. **Confirm your catalogue year.** Requirements depend on the year you started, so use the calendar that matches your entry year.\n3. **Talk to an academic advisor** in the Faculty of Science or the School of Computer Science. They can check your degree audit and tell you how many courses you still need.\n\nIf you tell me your entry year and what you've completed so far, I can help you think through course options or how to plan the remaining requirements."
+  }
+]

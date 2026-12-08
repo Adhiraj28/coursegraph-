@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "The only Computer Science course I have completed is COMP-1400. Can I register in COMP-2650?"
+  },
+  {
+    "role": "assistant",
+    "content": "I can't confirm that from the information I have. Prerequisites can change between calendar years, so I don't want to give you a wrong answer.\n\nTo check:\n- **Look up COMP-2650 in the current University of Windsor Undergraduate Calendar.** The course description lists the prerequisites.\n- **Check your registration system.** It will flag unmet prerequisites when you try to add the course.\n- **Ask a Computer Science academic advisor.** They can confirm whether COMP-1400 alone is enough, and whether any other courses or a program-level requirement apply to you.\n\nIf you tell me which COMP-2650 prerequisites the calendar lists, I can help you work out your next steps."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which courses list COMP-2120 as a prerequisite?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the course catalog or prerequisite data available, so I can't reliably list which courses require COMP-2120. To find this:\n\n- **Undergraduate Calendar:** Search the University of Windsor calendar for COMP-2120. Prerequisites for other courses are listed in their own course descriptions, so you'd need to check the Computer Science course listings for \"COMP-2120\" in the prerequisite lines.\n- **Student Information System or course search:** Many registration systems show \"required for\" or prerequisite information.\n- **Academic advisor:** An advisor in the Computer Science department can confirm the current requirements and help plan your sequence.\n\nIf you paste the calendar descriptions for the Computer Science courses, I can scan them and list every course that names COMP-2120 as a prerequisite."
+  }
+]

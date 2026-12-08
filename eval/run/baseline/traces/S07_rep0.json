@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Do I have to take COMP-3680 before COMP-4680 Advanced Networking?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have verified prerequisite data for COMP-3680 or COMP-4680 in my reference material, so I can't confirm whether COMP-3680 is required before COMP-4680 at the University of Windsor.\n\nTo get an accurate answer, you can:\n\n- **Check the official course calendar** on the University of Windsor website. The entry for COMP-4680 lists its prerequisites.\n- **Look at your degree audit** in WebAdvisor or your student portal, which shows what you still need.\n- **Ask your academic advisor** in the School of Computer Science, who can confirm this and plan your remaining courses with you.\n\nIf you tell me which program you're in or which courses you've already completed, I can help you think through your remaining requirements."
+  }
+]

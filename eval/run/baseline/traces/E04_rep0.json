@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "I want to learn to build mobile apps. Which course covers that?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the current course catalogue available, so I can't name the exact course. To find it:\n\n1. **Search the University of Windsor undergraduate calendar** for Computer Science courses with keywords like \"mobile,\" \"Android,\" \"iOS,\" \"app development,\" or \"human-computer interaction.\"\n2. **Check the course descriptions** for mobile-specific content (e.g., Android/Kotlin, iOS/Swift, or cross-platform frameworks like React Native or Flutter).\n3. **Ask your academic advisor** to confirm which courses are offered this term and which fit your degree plan.\n\nIf you're not finding a mobile-specific course, a strong software development or web/app course can give you the foundations, and you can build mobile skills through a project or self-study. If you tell me your year and program, I can suggest what to look for in your degree requirements."
+  }
+]

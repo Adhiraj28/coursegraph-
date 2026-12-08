@@ -1,0 +1,26 @@
+# Lower bounds are the versions the project was built and tested with (Python 3.13).
+
+# ingestion
+pymupdf>=2.2
+requests>=2.34
+python-dotenv>=1.2
+
+# retrieval
+sentence-transformers>=6.3
+faiss-cpu>=1.16
+langchain-core>=1.8
+langchain-community>=0.4.2
+langchain-huggingface>=1.3
+
+# generation: the API model via the Anthropic SDK, open models via NVIDIA's hosted API
+anthropic>=2.14
+langchain-nvidia-ai-endpoints>=1.5
+
+# interface
+streamlit>=1.67
+
+# evaluation
+ragas>=0.4.4
+
+# tests
+pytest>=9.2

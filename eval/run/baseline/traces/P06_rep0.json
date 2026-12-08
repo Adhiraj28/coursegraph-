@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Can I take COMP-3680 Network Practicum if I have passed COMP-3670 but not COMP-3300?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have verified prerequisite data for COMP-3680 in front of me, so I can't confirm this from the course calendar. Here's how to check quickly:\n\n1. **Check the official calendar entry.** Look up COMP-3680 in the University of Windsor Undergraduate Calendar (under Computer Science course descriptions). The \"Prerequisite\" line will list exactly what's required.\n2. **Check for co-requisites or \"or permission of instructor\" clauses.** Some courses accept alternatives, so read the full wording.\n3. **Confirm with your advisor or the CS department** if the wording is unclear or you're planning around a registration deadline.\n\nIf you paste the prerequisite text from the calendar here, I can help you interpret what it means for your situation, including whether passing COMP-3670 alone satisfies it."
+  }
+]

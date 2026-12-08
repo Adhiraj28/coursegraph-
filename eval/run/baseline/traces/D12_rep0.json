@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "How many courses does the Bachelor of Computer Science (Honours Data Science) require?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have a verified course count for the Bachelor of Computer Science (Honours Data Science) at the University of Windsor, and I don't want to guess, since requirements change by catalogue year.\n\nTo get the accurate number:\n\n- **Check the current Undergraduate Academic Calendar** on the University of Windsor website, under the Faculty of Science or the School of Computer Science program listings. The calendar lists the required core courses, electives, and total credit hours for your catalogue year.\n- **Contact the School of Computer Science** or an academic advisor, who can confirm requirements and tell you how they apply to your specific entry year.\n- **Run a degree audit** through your student portal if available, which shows your remaining requirements.\n\nIf you tell me your entry year or paste the requirements section from the calendar, I can help you break down what's left, check prerequisites, or plan your course sequence."
+  }
+]

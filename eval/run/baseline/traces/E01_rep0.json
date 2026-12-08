@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which courses do I need for the Multi-media specialization?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the current course list for the Multi-media specialization, and I'd rather not guess at course codes or credit requirements, since those change from year to year.\n\nTo find the authoritative list:\n\n- **Check the current Undergraduate Calendar** for the Computer Science program at the University of Windsor. The specialization requirements, including required and elective courses, are usually listed under the program's degree requirements.\n- **Contact the School of Computer Science** or an academic advisor to confirm the requirements for your catalogue year, since they apply based on when you started.\n- **Check your degree audit or Degree Works** (if your university uses it) to see which specialization requirements you've completed and which remain.\n\nIf you paste the specialization section from the calendar, I can help you map out the remaining courses, check prerequisites, or plan a term-by-term schedule."
+  }
+]

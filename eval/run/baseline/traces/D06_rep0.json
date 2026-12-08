@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which Business courses are required in the Bachelor of Science (Honours Computer Information Systems)?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the current official course list for the Bachelor of Science (Honours) in Computer Information Systems, so I can't give you a reliable list of required Business courses. Requirements change between calendar years, and I'd rather not guess.\n\nTo get the accurate list:\n\n- **Check the current Undergraduate Calendar** on the University of Windsor website. Look under the CIS program requirements for the Business course requirements and any approved electives.\n- **Contact the program advisor** or the Odette School of Business / Faculty of Science advising office, depending on where the CIS program is housed.\n- **Use your degree audit** on the student portal (WinSis), which lists the requirements you still need to complete.\n\nIf you tell me which catalogue year you're following, or paste the requirements section from the calendar, I can help you map out the courses, check prerequisites, or plan your schedule."
+  }
+]

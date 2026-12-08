@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which course teaches C++?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the current course catalogue, so I can't confirm which Windsor course covers C++ or its course code. Programming courses and their content can change from year to year, so I don't want to guess.\n\nTo find out:\n- **Search the University of Windsor undergraduate calendar** for Computer Science course descriptions. Look for \"C++\" or \"object-oriented programming.\"\n- **Check the School of Computer Science course listings** on the department website for the current term.\n- **Ask your academic advisor**, who can confirm which course uses C++ this year and whether it's required or elective for your program.\n\nIf you tell me your program and year, I can help you plan which programming courses to look at next."
+  }
+]

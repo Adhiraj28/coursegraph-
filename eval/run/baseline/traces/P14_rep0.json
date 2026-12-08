@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which courses do I need before COMP-4200 Mobile Application Development?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have verified prerequisite information for COMP-4200 in my available materials, so I can't give you a reliable list. Prerequisites can change between calendar years, and guessing could lead you to register incorrectly.\n\nTo confirm them:\n\n- **University of Windsor Undergraduate Calendar:** Search for COMP-4200 under the Computer Science course listings. Prerequisites are printed with each course description.\n- **Student Portal (WebAdvisor/Lancer Portal):** The course catalog or registration screen usually shows prerequisites.\n- **CS department advisor:** They can confirm whether your completed courses satisfy the requirement, including any equivalents or permission-of-instructor options.\n\nIf you tell me which courses you've completed, I can help you work out what you might still need. You should still verify the final requirements with an advisor."
+  }
+]

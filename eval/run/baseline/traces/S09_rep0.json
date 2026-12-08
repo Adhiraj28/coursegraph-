@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "In which year does the Software Engineering Specialization program recommend taking COMP-2800?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the current Software Engineering Specialization roadmap, so I can't confirm which year COMP-2800 is recommended for. I'd rather not guess, since timing matters for prerequisites.\n\nTo find the answer:\n\n- **Undergraduate Calendar:** The University of Windsor calendar lists the specialization's year-by-year course sequence and prerequisites for COMP-2800.\n- **School of Computer Science:** An academic advisor can confirm the recommended year and any recent changes.\n- **Degree audit or student portal:** This shows your specific requirements based on your catalogue year.\n\nIf you share the calendar's course listing or prerequisite details for COMP-2800, I can help you interpret them or plan your course sequence."
+  }
+]

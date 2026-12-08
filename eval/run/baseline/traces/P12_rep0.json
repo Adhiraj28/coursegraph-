@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "What are the prerequisites for MATH-1730 Integral Calculus?"
+  },
+  {
+    "role": "assistant",
+    "content": "MATH 1730 (Integral Calculus) generally requires **MATH 1710 (Differential Calculus)** or an equivalent background, typically Ontario Grade 12 Calculus and Vectors (MCV4U) or the equivalent calculus content.\n\nI can't confirm the exact current wording from here, so please check the prerequisites in the current University of Windsor Undergraduate Calendar or the course listing in WebAdvisor. If you're unsure whether your prior coursework counts, your academic advisor or the Department of Mathematics and Statistics can confirm it."
+  }
+]

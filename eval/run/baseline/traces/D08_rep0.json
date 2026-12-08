@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "How many grades below 50% is a Computer Science co-op student allowed to have on their transcript?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the specific co-op academic standing policy for Computer Science at the University of Windsor, so I can't give you a reliable number.\n\nIn general, grades below 50% are failing grades, and co-op programs usually set their own rules on failed courses and minimum averages. Those rules can also affect whether you stay in the co-op stream.\n\nTo get the exact answer:\n- **Check the current Undergraduate Academic Calendar** for the Faculty of Science (or the relevant faculty) under academic standing and co-op requirements.\n- **Contact the Co-operative Education office** (Career Services/Co-op), which can confirm the rules that apply to you.\n- **Ask a Computer Science academic advisor** if you're concerned about a specific course or grade.\n\nIf you tell me which course or situation you're thinking about, I can help you work out what to ask."
+  }
+]

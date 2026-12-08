@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which courses does the calendar recommend for second year of the Bachelor of Computer Science (Honours)?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the current University of Windsor Undergraduate Calendar available, so I can't confirm the exact second-year course list for the Bachelor of Computer Science (Honours). I don't want to give you a list that might be out of date or wrong.\n\nTo get the accurate list:\n\n1. **Check the Undergraduate Calendar** on the University of Windsor website, under the Faculty of Science (or the faculty that houses Computer Science) and the Bachelor of Computer Science (Honours) program requirements. Make sure you're looking at the calendar year that matches your admission year.\n2. **Contact the School of Computer Science** or your academic advisor to confirm requirements, especially if you have transfer credit or are on a different program track.\n\nIf you paste the relevant calendar section here, I can help you parse the requirements, check prerequisites between courses, or plan your schedule around them."
+  }
+]

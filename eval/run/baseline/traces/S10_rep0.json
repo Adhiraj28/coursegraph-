@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "I want to take COMP-4770 Artificial Intelligence for Games. Which courses lead up to it?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the verified prerequisite list for COMP-4770 Artificial Intelligence for Games, so I can't tell you its exact prerequisite chain without risking an error.\n\nTo confirm it:\n- **Check the University of Windsor undergraduate calendar** (the Computer Science section lists each course's prerequisites and corequisites).\n- **Check WebAdvisor/Student Centre**, which shows prerequisites when you look up the course.\n- **Contact the School of Computer Science** or your academic advisor, who can confirm whether any prerequisites are enforced or can be waived.\n\nIf you tell me which courses you've completed (for example, your programming, data structures, or any earlier AI or math courses), I can help you work out how your transcript lines up with what's typically required for upper-year AI electives and suggest a sensible sequence."
+  }
+]

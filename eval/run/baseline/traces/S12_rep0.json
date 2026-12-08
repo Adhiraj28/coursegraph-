@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Should I take COMP-4540 before COMP-2540?"
+  },
+  {
+    "role": "assistant",
+    "content": "You should generally take **COMP-2540 before COMP-4540**. Course numbering usually reflects progression: 2000-level courses are lower-level foundations, and 4000-level courses often build on them or list them as prerequisites.\n\nI don't have the current prerequisite details in front of me, so please confirm in the University of Windsor undergraduate calendar or with your academic advisor. Check the prerequisites listed for COMP-4540 in particular. If COMP-2540 is one of them, you'll need it first. If you're unsure whether you can take either course yet, your advisor can review your transcript and degree plan."
+  }
+]

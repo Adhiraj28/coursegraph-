@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which course should I take to learn about software testing?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the current course catalogue, so I can't name the exact course without risking an error. To find it:\n\n1. **Search the University of Windsor undergraduate calendar** for Computer Science course descriptions. Look for terms like \"software testing,\" \"software engineering,\" \"software quality,\" or \"verification and validation.\"\n2. **Check prerequisites** for any course you find, since software testing courses often require a software engineering or programming course first.\n3. **Confirm with your academic advisor** that the course counts toward your degree requirements and fits your timetable.\n\nIf you tell me which courses you've completed or what year you're in, I can help you narrow down the options."
+  }
+]

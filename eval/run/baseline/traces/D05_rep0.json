@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which courses are used to calculate the major average for the Bachelor of Computer Science (General)?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have a verified list of the courses used to calculate the major average for the Bachelor of Computer Science (General) at the University of Windsor, and I don't want to guess at course codes.\n\nTo find the answer:\n\n- **Check the current Undergraduate Academic Calendar** (under the Faculty of Science or the School of Computer Science). The program's requirements section usually states which courses count toward the major average.\n- **Contact the School of Computer Science** or your academic advisor. They can confirm the calculation rules, including whether it covers all required major courses or only a subset.\n- **Check your degree audit** in Student Centre, which may show your major average.\n\nIf you tell me which year's calendar you're using or share the program requirements, I can help you work through what the requirements mean."
+  }
+]

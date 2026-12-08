@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "How many courses in total does the Bachelor of Science (Honours Computer Information Systems) require?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the official degree requirements for the Bachelor of Science (Honours) in Computer Information Systems, so I can't give you a reliable course count.\n\nThe **University of Windsor Undergraduate Calendar** lists the current course requirements for each honours program, including the total number of courses, required core courses, and electives. Check the Computer Science or Computer Information Systems section for the catalogue year you entered under, since requirements can change between years.\n\nFor a definitive answer, contact the School of Computer Science advising office. They can also confirm how your course count applies to your own degree plan."
+  }
+]

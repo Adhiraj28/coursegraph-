@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Can COMP-2057 Introduction to the Internet be counted toward the major requirements of a Computer Science degree?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have verified information about whether COMP-2057 Introduction to the Internet counts toward the Computer Science major requirements, so I can't give you a reliable yes or no.\n\nTo confirm, you can:\n\n1. **Check the University of Windsor Undergraduate Calendar** for the current Computer Science program requirements, including the list of required and approved elective courses.\n2. **Contact the School of Computer Science** or your academic advisor. They can confirm whether this course counts toward your specific degree and catalogue year.\n3. **Use your degree audit** (through your student portal, if available) to see how the course is classified in your program.\n\nIf you tell me which program and catalogue year you're in, I can help you work out what to ask or what else to look for in the requirements."
+  }
+]

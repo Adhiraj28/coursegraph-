@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "In which year of the Bachelor of Computer Science (Honours) does the calendar recommend taking COMP-3110?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the current University of Windsor calendar in front of me, so I can't confirm the recommended year for COMP-3110. The \"3\" in the course number suggests a third-year course, but please verify the recommended year and prerequisites in the current undergraduate calendar or with a CS academic advisor before planning your schedule."
+  }
+]

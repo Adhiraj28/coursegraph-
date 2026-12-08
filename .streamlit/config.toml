@@ -1,0 +1,48 @@
+[theme]
+base = "light"
+primaryColor = "#0A4D8C"
+backgroundColor = "#FAF9F6"
+secondaryBackgroundColor = "#F1EFE9"
+textColor = "#16181D"
+linkColor = "#0A4D8C"
+borderColor = "#E6E3DB"
+font = "Inter, 'Segoe UI', system-ui, sans-serif"
+headingFont = "Newsreader, Georgia, serif"
+codeFont = "'JetBrains Mono', Consolas, monospace"
+baseFontSize = 16
+baseRadius = "10px"
+showWidgetBorder = true
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter.woff2"
+weight = "100 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Newsreader"
+url = "app/static/fonts/newsreader.woff2"
+weight = "200 800"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Newsreader"
+url = "app/static/fonts/newsreader-italic.woff2"
+weight = "200 800"
+style = "italic"
+
+[[theme.fontFaces]]
+family = "JetBrains Mono"
+url = "app/static/fonts/jetbrains-mono.woff2"
+weight = "100 800"
+style = "normal"
+
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false

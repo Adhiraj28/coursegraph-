@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "Which course compares programming paradigms such as functional and logic programming?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have the current course catalog available, so I can't confirm which Windsor course covers functional and logic programming paradigms. Courses like this are usually titled something like \"Programming Languages\" or \"Principles of Programming Languages,\" often at the upper-year level.\n\nTo find the right course:\n- Search the University of Windsor undergraduate calendar for \"programming languages\" or \"paradigms\" under the School of Computer Science.\n- Check the course description for topics such as functional, logic, or object-oriented paradigms.\n- Ask the CS undergraduate advisor to confirm the course code, prerequisites, and whether it's offered this term.\n\nIf you tell me which courses you've completed, I can help you check whether you meet the prerequisites once you have the course details."
+  }
+]

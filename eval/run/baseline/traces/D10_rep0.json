@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "How many courses make up the Certificate in Applied Information Technology?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have verified information on the number of courses in the Certificate in Applied Information Technology, and I don't want to give you a number that might be wrong.\n\nTo find the exact requirements:\n\n- **Check the University of Windsor Undergraduate Calendar** for the current certificate listing. It states the required courses and total credit hours.\n- **Contact the Faculty of Science or the School of Computer Science** for confirmation.\n- **Ask an academic advisor** to review your specific situation, including any prerequisites or overlap with your degree.\n\nIf you can share the calendar entry or course list, I can help you work out prerequisites, sequencing, or how the certificate fits with your program."
+  }
+]

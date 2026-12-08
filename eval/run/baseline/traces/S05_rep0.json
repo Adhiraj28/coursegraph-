@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are CourseGraph, an academic advising assistant for Computer Science students at the University of Windsor.\n\nAnswer the student's question about courses, prerequisites and degree requirements. Be concise and direct."
+  },
+  {
+    "role": "user",
+    "content": "I have finished COMP-2999. What should I take next to continue in that stream?"
+  },
+  {
+    "role": "assistant",
+    "content": "I don't have information about COMP-2999 or its stream in my course data, so I can't say what comes next without guessing.\n\nTo help, I need a few details:\n\n1. **Course title and stream.** What is COMP-2999 called, and which stream is it part of (for example, software, AI, or systems)?\n2. **Your program and year.** This determines which requirements apply to you.\n3. **Your completed courses.** Listing them lets me check prerequisites for the next options.\n\nYou can also check the current University of Windsor undergraduate calendar for the stream's course sequence and prerequisites, or ask your academic advisor to confirm your next courses before you register."
+  }
+]
